@@ -118,7 +118,7 @@ These requirements are recommended to people who wants to compile *swigex* R pac
 * From the *mingw64* shell command prompt, execute following instructions:
 
 ````
-pacman -Sy mingw-w64-x86_64-doxygen
+pacman -Sy mingw-w64-ucrt-x86_64-doxygen
 Rscript -e 'install.packages(c("roxygen2", "knitr", "callr"),repos="https://cloud.r-project.org")'
 ````
 
