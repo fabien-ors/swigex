@@ -52,6 +52,13 @@ project(swigex
 # Build the full version
 set (PROJECT_FULL_VERSION "${PROJECT_VERSION}${PROJECT_VERSION_SUFFIX}")
 
+if (CMAKE_COMPILER_IS_GNUCC
+    AND CMAKE_CXX_COMPILER_VERSION VERSION_GREATER_EQUAL 10.0)
+  # GCC 15.x or upper detected
+  set(GCC15 ON)
+endif()
+message(STATUS "GCC15="  ${BUILD_PYTHON})
+
 ####################################################
 ## CONFIGURATION
 
