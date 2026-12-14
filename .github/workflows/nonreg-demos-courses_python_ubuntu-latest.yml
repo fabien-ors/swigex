@@ -24,7 +24,7 @@ env:
 
 jobs:
   build:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@v4
@@ -49,6 +49,7 @@ jobs:
         uv pip install matplotlib
         uv pip install plotly
         uv pip install gstlearn
+        uv pip install 'swig>=4.5.0'
 
     - name: Configure build directory for python package
       run: |
@@ -76,3 +77,4 @@ jobs:
       with:
         name: demos-courses-python-logs
         path: ${{env.BUILD_DIR}}/tests/demos-courses-python-logs.tar.gz
+
